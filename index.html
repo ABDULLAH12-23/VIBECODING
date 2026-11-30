@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop laptops, smartphones, home electronics and accessories at TECH CITY. Technology. Quality. Innovation.">
+  <title>TECH CITY | Technology. Quality. Innovation.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="topbar">Free delivery on orders over $250 <span aria-hidden="true">✦</span> Shop smarter with TECH CITY</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="TECH CITY home">
+      <span class="brand-mark" aria-hidden="true">T<span>C</span></span>
+      <span class="brand-name">TECH<span>CITY</span><small>TECHNOLOGY. QUALITY. INNOVATION.</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#products">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <label class="search-box">
+        <span class="sr-only">Search products</span>
+        <input id="search-input" type="search" placeholder="Search products..." autocomplete="off">
+        <span aria-hidden="true">⌕</span>
+      </label>
+      <button class="cart-button" id="cart-toggle" aria-label="Open shopping cart">
+        <span aria-hidden="true">♧</span> <span class="cart-label">Cart</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><span></span> YOUR NEXT UPGRADE STARTS HERE</span>
+        <h1>Better tech.<br>Better <em>every day.</em></h1>
+        <p>Discover thoughtfully chosen technology that keeps you connected, productive, and ready for what’s next.</p>
+        <div class="hero-actions">
+          <a class="button button-orange" href="#products">Explore products <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#about">Why TECH CITY? <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-trust"><div class="avatar-stack" aria-hidden="true"><i>J</i><i>A</i><i>M</i></div><span><strong>4.9/5</strong> from 2,000+ happy customers</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-orbit"></div>
+        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1100&q=85" alt="Slim laptop ready for work and creativity">
+        <div class="hero-float float-top"><span class="float-icon">✦</span><span><strong>Curated for you</strong><small>Quality you can count on</small></span></div>
+        <div class="hero-float float-bottom"><span class="float-icon orange-icon">↗</span><span><strong>Upgrade your setup</strong><small>Find your next favorite</small></span></div>
+        <div class="hero-badge"><strong>TECH</strong><span>THAT MOVES<br>YOU FORWARD</span></div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Shopping benefits">
+      <div><span class="benefit-icon">◇</span><span><strong>Quality, always</strong><small>Products picked with care</small></span></div>
+      <div><span class="benefit-icon">↗</span><span><strong>Fast & reliable</strong><small>Delivery you can depend on</small></span></div>
+      <div><span class="benefit-icon">♡</span><span><strong>Here to help</strong><small>Real support from real people</small></span></div>
+      <div><span class="benefit-icon">✓</span><span><strong>Shop with confidence</strong><small>Easy, secure checkout</small></span></div>
+    </section>
+
+    <section class="products-section section-wrap" id="products">
+      <div class="section-heading">
+        <div><span class="eyebrow">THE GOOD STUFF</span><h2>Find your next <em>favorite.</em></h2></div>
+        <a class="text-link" href="#products">Shop all products <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="category-pills" aria-label="Filter products by category">
+        <button class="category-pill active" data-category="all">All products</button>
+        <button class="category-pill" data-category="Laptops">Laptops</button>
+        <button class="category-pill" data-category="Smartphones">Smartphones</button>
+        <button class="category-pill" data-category="Home">Home tech</button>
+        <button class="category-pill" data-category="Accessories">Accessories</button>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>No products match your search. Try another name or category.</p>
+    </section>
+
+    <section class="offer-banner">
+      <div class="offer-copy"><span class="eyebrow">A LITTLE SOMETHING EXTRA</span><h2>Good things come<br>in <em>bundles.</em></h2><p>Build your perfect setup and save on the essentials that work better together.</p><a class="button button-white" href="#products">Find your bundle <span aria-hidden="true">→</span></a></div>
+      <div class="offer-art">
+        <div class="offer-disc"></div>
+        <img class="offer-laptop" src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=85" alt="Laptop from the TECH CITY collection">
+        <div class="offer-tag"><strong>THE<br>SMART<br>SETUP</strong><span>MADE FOR MORE</span></div>
+      </div>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <div class="about-visual"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85" alt="Bright, welcoming workspace"><div class="about-note"><strong>Good tech.<br>Good people.</strong><span>That’s our kind of business.</span></div></div>
+      <div class="about-copy"><span class="eyebrow">A LITTLE ABOUT US</span><h2>Technology should<br>make life <em>better.</em></h2><p>TECH CITY started with one simple idea: finding the right technology should feel exciting, not overwhelming. We bring together dependable electronics, honest advice, and friendly service—all in one place.</p><p>From your first laptop to the little details that complete your home setup, we’re here to help you choose with confidence.</p><a class="text-link" href="#contact">Get to know us <span aria-hidden="true">→</span></a></div>
+    </section>
+
+    <section class="mission-strip">
+      <div><span class="eyebrow">OUR MISSION</span><h2>Technology. Quality. Innovation.</h2></div>
+      <p>Helping everyone find technology that fits their life, their work, and what they want to do next.</p>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <div class="contact-copy"><span class="eyebrow">WE’RE HERE FOR YOU</span><h2>Let’s talk <em>tech.</em></h2><p>Need a hand choosing something? Have a question about an order? We’d love to hear from you.</p>
+        <div class="contact-details">
+          <a href="tel:+15550142800"><span>☎</span><span><small>CALL US</small>+1 (555) 014-2800</span></a>
+          <a href="mailto:hello@techcity.example"><span>✉</span><span><small>EMAIL US</small>hello@techcity.example</span></a>
+          <a href="https://wa.me/15550142800" target="_blank" rel="noreferrer"><span>◉</span><span><small>WHATSAPP</small>Chat with our team</span></a>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <h3>Send us a message</h3>
+        <label>Your name<input name="name" type="text" placeholder="e.g. Alex Morgan" required></label>
+        <label>Email address<input name="email" type="email" placeholder="you@example.com" required></label>
+        <label>How can we help?<textarea name="message" rows="4" placeholder="Tell us what’s on your mind..." required></textarea></label>
+        <button class="button button-orange" type="submit">Send message <span aria-hidden="true">→</span></button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand brand-light" href="#home"><span class="brand-mark">T<span>C</span></span><span class="brand-name">TECH<span>CITY</span><small>TECHNOLOGY. QUALITY. INNOVATION.</small></span></a><p>Good tech for wherever life takes you.</p></div>
+      <div class="footer-links"><strong>EXPLORE</strong><a href="#products">Shop all</a><a href="#about">About us</a><a href="#contact">Get in touch</a></div>
+      <div class="footer-links"><strong>SHOP BY</strong><a href="#products" data-footer-category="Laptops">Laptops</a><a href="#products" data-footer-category="Smartphones">Smartphones</a><a href="#products" data-footer-category="Accessories">Accessories</a></div>
+      <div class="footer-signoff"><span>Technology.</span><span>Quality.</span><span>Innovation.</span></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 TECH CITY. All rights reserved.</span><span>Thoughtful tech. Everyday.</span></div>
+  </footer>
+
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-heading"><div><span class="eyebrow">YOUR PICKS</span><h2>Your cart <span id="drawer-count">(0)</span></h2></div><button id="cart-close" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-empty" id="cart-empty"><span>◇</span><h3>Your cart’s looking a little empty.</h3><p>Let’s find something you’ll love.</p><button class="button button-orange" id="continue-shopping">Explore products →</button></div>
+    <div class="cart-footer" id="cart-footer"><div class="subtotal"><span>Subtotal</span><strong id="cart-total">$0.00</strong></div><p>Shipping and taxes calculated at checkout.</p><button class="button button-orange checkout-button" id="checkout-button">Continue to checkout <span>→</span></button></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
